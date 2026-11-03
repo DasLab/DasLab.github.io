@@ -9,7 +9,7 @@ thumb: /assets/images/publications/pseudoknot_rna.png
 pdf: /assets/pdfs/Townley_Kladwang_Science_2026.pdf
 doi: "https://dx.doi.org/10.1126/science.aeg6829"
 featured: True
-order: 1
+order: 2
 link_labels:
   - "Preprint"
 link_urls:

@@ -7,5 +7,5 @@ volume: "94"
 pages: "51-78"
 pdf: /assets/pdfs/Proteins_-_2025_-_Kretsch_-_Functional_Relevance_of_CASP16_Nucleic_Acid_Predictions_as_Evaluated_by_Structure_Providers.pdf
 doi: "https://doi.org/10.1002/prot.70043"
-order: 10
+order: 11
 ---
