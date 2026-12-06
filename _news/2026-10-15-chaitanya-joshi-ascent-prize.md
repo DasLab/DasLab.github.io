@@ -1,7 +1,7 @@
 ---
 title: "Chaitanya Joshi: NUS Computing Ascent Prize"
 date: 2026-10-15
-image: /assets/images/news/ChaitanyaJ.png
+image: /assets/images/news/ascent_prize.png
 ---
 
 <p class="TEXT">
