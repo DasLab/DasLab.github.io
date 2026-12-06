@@ -1,0 +1,11 @@
+---
+title: "Chaitanya Joshi: NUS Computing Ascent Prize"
+date: 2026-10-15
+image: /assets/images/news/ChaitanyaJ.png
+---
+
+<p class="TEXT">
+Congratulations to <b>Chaitanya Joshi</b>, named a 2027 Ascent Fellow by the NUS Computing Ascent Prize for his work on RNA design with gRNAde!
+</p>
+
+<a class="read-more" href="https://www.comp.nus.edu.sg/research/nus-computing-ascent-prize/ascent-fellows/chaitanya-k-joshi/" rel="noopener noreferrer external" target="_blank">Read more →</a>
