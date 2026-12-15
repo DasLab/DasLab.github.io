@@ -5,6 +5,7 @@ authors: Joshi, C.K., Porebski, P.J., Lee, Y., Zouinkhi, M., Anand, R., Gao, S.M
 journal: bioRxiv
 pdf: /assets/pdfs/Nucleo.pdf
 thumb: /assets/images/news/Dhaf_gly_nucleo.png
+featured: True
 order: 0
 link_labels:
   - "Preprint"
