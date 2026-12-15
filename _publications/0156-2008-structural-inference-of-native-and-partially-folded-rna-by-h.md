@@ -11,5 +11,5 @@ order: 156
 link_labels:
   - "Scripts"
 link_urls:
-  - "/site_data/pub_data/MOHCA_matlab_analysis_scripts.tgz"
+  - "https://github.com/DasLab/DasLab.github.io/releases/download/pub-data/MOHCA_matlab_analysis_scripts.tgz"
 ---

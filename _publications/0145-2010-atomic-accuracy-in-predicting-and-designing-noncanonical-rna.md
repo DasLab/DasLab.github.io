@@ -13,5 +13,5 @@ link_labels:
   - "Models"
 link_urls:
   - "http://rosie.rosettacommons.org/rna_denovo/"
-  - "/site_data/pub_data/farfar_models.tgz"
+  - "https://github.com/DasLab/DasLab.github.io/releases/download/pub-data/farfar_models.tgz"
 ---

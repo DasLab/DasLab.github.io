@@ -1,6 +1,6 @@
 ---
 name: Jigyasa Verma
-role: Postdoctoral Associate
+role: Postdoctoral Fellow
 photo: /assets/images/people/JigyasaV.jpg
 status: current
 last_name: verma

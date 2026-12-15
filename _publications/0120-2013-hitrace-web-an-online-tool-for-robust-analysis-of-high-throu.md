@@ -11,5 +11,5 @@ order: 120
 link_labels:
   - "Server"
 link_urls:
-  - "http://hitrace.org/"
+  - "https://ribokit.github.io/HiTRACE/"
 ---

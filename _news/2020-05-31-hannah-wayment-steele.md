@@ -1,7 +1,7 @@
 ---
 title: Hannah Wayment-Steele
 date: 2020-05-31
-image: /assets/images/news/image.png
+image: /assets/images/publications/EternaFold_Thumbnail2.png
 ---
 
 <p class="TEXT">

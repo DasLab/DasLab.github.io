@@ -1,6 +1,6 @@
 title: Das Lab
 description: Stanford Biochemistry Department — model and design the RNA sequences that define and regulate living systems.
-url: "https://daslab.github.io"
+url: "https://daslab.stanford.edu"
 baseurl: ""
 
 permalink: /:collection/:name/
@@ -27,6 +27,7 @@ exclude:
   - Gemfile.lock
   - vendor
   - README.md
+  - CONTRIBUTING.md
   - .gitignore
   - _scrape
   - tools

@@ -11,5 +11,5 @@ order: 133
 link_labels:
   - "Models"
 link_urls:
-  - "/site_data/pub_data/3P49_kt_ChouDas.tgz"
+  - "https://github.com/DasLab/DasLab.github.io/releases/download/pub-data/3P49_kt_ChouDas.tgz"
 ---

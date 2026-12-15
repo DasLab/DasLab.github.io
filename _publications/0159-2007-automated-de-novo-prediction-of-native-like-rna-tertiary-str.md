@@ -11,5 +11,5 @@ order: 159
 link_labels:
   - "Models"
 link_urls:
-  - "/site_data/pub_data/farna_decoys.tgz"
+  - "https://github.com/DasLab/DasLab.github.io/releases/download/pub-data/farna_decoys.tgz"
 ---
