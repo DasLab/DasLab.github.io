@@ -1,7 +1,7 @@
 ---
 title: Deni Szokoli
 date: 2026-09-01
-image: /assets/images/people/DeniS.jpg
+image: /assets/images/news/DeniS_square.jpg
 ---
 
 <p>
