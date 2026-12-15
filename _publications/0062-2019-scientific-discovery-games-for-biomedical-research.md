@@ -1,7 +1,7 @@
 ---
 title: Scientific discovery games for biomedical research
 year: 2019
-authors: Das, R., Keep, B., Washington, P, Riedel-Kruse, I. H.
+authors: Das, R., Keep, B., Washington, P., and Riedel-Kruse, I.H.
 journal: Annual Review of Biomedical Data Science
 volume: "2"
 pages: "253-279"

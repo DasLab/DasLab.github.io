@@ -4,9 +4,9 @@ date: 2015-07-11
 image: /assets/images/news/logo_eternacon.png
 ---
 
-<p class="TEXT">
-              The first ever EternaCon happened at Stanford University on July 11-12! Video and proceedings are being collected at the <a href="http://eternagame.org/web/news/6044246/">Eterna site</a>.
-            </p>
+<p>
+The first ever EternaCon happened at Stanford University on July 11-12! Video and proceedings are being collected at the <a href="http://eternagame.org/web/news/6044246/" target="_blank" rel="noopener noreferrer external">Eterna site</a>.
+</p>
 
 
-<a class="read-more" href="https://sites.google.com/site/eternacon2015/" rel="noopener noreferrer external" target="_blank">Read more →</a>
+<a class="read-more" href="https://web.archive.org/web/20191210041338/https://sites.google.com/site/eternacon2015/" target="_blank" rel="noopener noreferrer external">Read more →</a>

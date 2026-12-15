@@ -6,6 +6,6 @@ journal: Science
 volume: "322"
 pages: "446-449"
 pdf: /assets/pdfs/2008_Fenn_Science.pdf
-doi: "http://www.sciencemag.org/content/322/5900/446.short"
+doi: "https://www.sciencemag.org/content/322/5900/446.short"
 order: 153
 ---

@@ -8,6 +8,6 @@ pages: "866-873"
 thumb: /assets/images/publications/RNAmake_spinachTTRs.png
 pdf: /assets/pdfs/Yesselman_et_al-2019-Nature_Nanotechnology_WITH_SI.pdf
 doi: "https://rdcu.be/bO6fs"
-featured: True
+featured: true
 order: 60
 ---

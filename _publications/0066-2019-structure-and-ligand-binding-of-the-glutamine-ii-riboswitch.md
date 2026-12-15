@@ -1,7 +1,7 @@
 ---
 title: Structure and ligand binding of the glutamine-II riboswitch
 year: 2019
-authors: Huang, L., Wang, J., Watkins, A. M., Das, R., and Lilley, D. M. J.
+authors: Huang, L., Wang, J., Watkins, A.M., Das, R., and Lilley, D.M.J.
 journal: Nucleic Acids Research
 volume: "47"
 pages: "7666-7675"

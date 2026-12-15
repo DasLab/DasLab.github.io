@@ -4,6 +4,6 @@ date: 2016-05-05
 image: /assets/images/news/eterna_magazine.jpg
 ---
 
-<p class="TEXT">
+<p>
 Stanford magazine writes about our lab and recent developments in Eterna, including the player-created Eterna100 benchmark and the OpenTB challenge.
-            </p>
+</p>

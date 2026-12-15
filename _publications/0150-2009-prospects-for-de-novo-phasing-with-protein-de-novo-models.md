@@ -6,6 +6,6 @@ journal: Acta Crystallographica Section D
 volume: "65"
 pages: "169-175"
 pdf: /assets/pdfs/2009_Das_ActaCryst.pdf
-doi: "http://scripts.iucr.org/cgi-bin/paper?S0907444908020039"
+doi: "https://scripts.iucr.org/cgi-bin/paper?S0907444908020039"
 order: 150
 ---

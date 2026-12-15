@@ -7,7 +7,7 @@ volume: "20"
 pages: "1815-1826"
 thumb: /assets/images/publications/2014_Tian_RNA.png
 pdf: /assets/pdfs/2014_Tian_RNA.pdf
-doi: "http://rnajournal.cshlp.org/content/20/11/1815"
-featured: True
+doi: "https://rnajournal.cshlp.org/content/20/11/1815"
+featured: true
 order: 112
 ---

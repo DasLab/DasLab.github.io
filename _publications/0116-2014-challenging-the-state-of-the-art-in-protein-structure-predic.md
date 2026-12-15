@@ -6,6 +6,6 @@ journal: Proteins
 volume: "82"
 pages: "26-42"
 pdf: /assets/pdfs/2014_Kryshtafovych_Protein.pdf
-doi: "http://onlinelibrary.wiley.com/doi/10.1002/prot.24489/abstract"
+doi: "https://onlinelibrary.wiley.com/doi/10.1002/prot.24489/abstract"
 order: 116
 ---

@@ -7,7 +7,7 @@ volume: "49"
 pages: "7414-7416"
 thumb: /assets/images/publications/2010_Kladwang_Biochem.jpg
 pdf: /assets/pdfs/2010_Kladwang_Biochem.pdf
-doi: "http://pubs.acs.org/doi/abs/10.1021/bi101123g"
-featured: True
+doi: "https://pubs.acs.org/doi/abs/10.1021/bi101123g"
+featured: true
 order: 143
 ---

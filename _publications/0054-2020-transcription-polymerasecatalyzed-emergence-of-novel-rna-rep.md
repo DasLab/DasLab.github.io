@@ -1,7 +1,7 @@
 ---
 title: Transcription polymerase–catalyzed emergence of novel RNA replicons
 year: 2020
-authors: Jain, N., Blauch, L. R., Szymanski, M. R., Das, R., Tang, S. K. Y., Yin, Y. W., Fire, A. Z.
+authors: Jain, N., Blauch, L.R., Szymanski, M.R., Das, R., Tang, S.K.Y., Yin, Y.W., and Fire, A.Z.
 journal: Science
 volume: "368"
 pages: "eaay0688"

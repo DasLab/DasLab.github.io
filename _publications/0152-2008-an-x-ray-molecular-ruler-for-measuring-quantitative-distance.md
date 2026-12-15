@@ -6,6 +6,6 @@ journal: PLOS One
 volume: "3"
 pages: "e3229"
 pdf: /assets/pdfs/2008_Fenn_PLOSOne.pdf
-doi: "http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0003229"
+doi: "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0003229"
 order: 152
 ---

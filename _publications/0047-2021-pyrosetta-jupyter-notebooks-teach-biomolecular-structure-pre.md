@@ -1,7 +1,7 @@
 ---
-title: PyRosetta jupyter notebooks teach biomolecular structure prediction and design
+title: PyRosetta Jupyter notebooks teach biomolecular structure prediction and design
 year: 2021
-authors: Le, K., Adolf-Bryfogle, J., Klima, J., Lyskov, S., Labonte, J., Bertolani, S., Roy Burman, S., Leaver-Fay, A., Weitzner, B., Maguire, J., Rangan, R., Adrianowycz, M., Alford, R., Adal, A., Nance, M., Das, R., Dunbrack, R., Schief, W., Kuhlman, B., Siegel, J., Gray, J.
+authors: Le, K., Adolf-Bryfogle, J., Klima, J., Lyskov, S., Labonte, J., Bertolani, S., Roy Burman, S., Leaver-Fay, A., Weitzner, B., Maguire, J., Rangan, R., Adrianowycz, M., Alford, R., Adal, A., Nance, M., Das, R., Dunbrack, R., Schief, W., Kuhlman, B., Siegel, J., and Gray, J.
 journal: The Biophysicist
 volume: "2"
 pages: "108-122"

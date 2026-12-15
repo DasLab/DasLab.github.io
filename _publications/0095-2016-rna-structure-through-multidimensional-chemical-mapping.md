@@ -2,7 +2,7 @@
 title: RNA structure through multidimensional chemical mapping
 year: 2016
 authors: Tian, S., and Das, R.
-journal: Quarterly Review of Biophysics
+journal: Quarterly Reviews of Biophysics
 volume: "49"
 pages: "1-30"
 pdf: /assets/pdfs/2016_Tian_QRB.pdf

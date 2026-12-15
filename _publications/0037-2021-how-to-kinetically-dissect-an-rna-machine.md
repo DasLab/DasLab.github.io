@@ -1,7 +1,7 @@
 ---
 title: How to Kinetically Dissect an RNA Machine
 year: 2021
-authors: Das, R., Russell, R.
+authors: Das, R., and Russell, R.
 journal: Biochemistry
 volume: "60"
 pages: "3485-3490"

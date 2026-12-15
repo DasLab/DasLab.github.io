@@ -25,9 +25,9 @@ permalink: /resources/
 </div>
 
 <div class="resource-row">
-  <p class="resource-text"><strong>For citizen scientists.</strong> Join us! Create RNAs for molecular medicine and synthetic biology at <a href="https://www.eternagame.org/web/" target="_blank" rel="noopener noreferrer external">Eterna</a>.</p>
+  <p class="resource-text"><strong>For citizen scientists.</strong> Join us! Create RNAs for molecular medicine and synthetic biology at <a href="https://eternagame.org/" target="_blank" rel="noopener noreferrer external">Eterna</a>.</p>
   <div class="resource-icon">
-    <a href="https://www.eternagame.org/web/" target="_blank" rel="noopener noreferrer external">
+    <a href="https://eternagame.org/" target="_blank" rel="noopener noreferrer external">
       <img src="{{ '/assets/images/site/public/img_resources_citizen.png' | relative_url }}" alt="Eterna">
     </a>
   </div>

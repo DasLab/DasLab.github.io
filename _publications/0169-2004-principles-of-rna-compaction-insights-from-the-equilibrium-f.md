@@ -1,5 +1,5 @@
 ---
-title: "Principles of RNA compaction: insights from the equilibrium folding pathway of the P4-P6 RNA domain in monovalent cations."
+title: "Principles of RNA compaction: insights from the equilibrium folding pathway of the P4-P6 RNA domain in monovalent cations"
 year: 2004
 authors: Takamoto, K., Das, R., He, Q., Doniach, S., Brenowitz, M., Herschlag, D., and Chance, M.
 journal: Journal of Molecular Biology

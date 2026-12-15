@@ -140,6 +140,25 @@ hr { border: 0; border-top: 1px dotted $text-faint; margin: 2rem 0; }
     }
   }
 
+  /* Visually hidden but still focusable, so keyboard users can open the menu. */
+  .nav-toggle {
+    display: block;
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    margin: -1px;
+    padding: 0;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+    white-space: nowrap;
+    border: 0;
+  }
+  .nav-toggle:focus-visible + .nav-toggle-label {
+    outline: 2px solid $accent;
+    outline-offset: 4px;
+    border-radius: 2px;
+  }
+
   .nav-toggle:checked ~ .primary-nav { max-height: 30em; }
   .nav-toggle:checked ~ .nav-toggle-label span:nth-child(1) { transform: translateY(9px) rotate(45deg); }
   .nav-toggle:checked ~ .nav-toggle-label span:nth-child(2) { opacity: 0; }
@@ -196,7 +215,7 @@ hr { border: 0; border-top: 1px dotted $text-faint; margin: 2rem 0; }
     aspect-ratio: auto !important;
     height: 200px !important;
     background-size: auto 100% !important;
-    background-position: 0% 50% !important;
+    background-position: 100% 50% !important;
   }
   .page-hero-tab {
     /* Mobile: drive sizing from HEIGHT only and let width auto-derive
@@ -239,17 +258,6 @@ hr { border: 0; border-top: 1px dotted $text-faint; margin: 2rem 0; }
   .accent { color: $accent-hover; }
 }
 
-.word-research-1,
-.word-research-2,
-.word-research-3 {
-  display: inline-block;
-  background: url("{{ '/assets/images/site/public/word_research.png' | relative_url }}") no-repeat;
-  flex-shrink: 0;
-}
-.word-research-1 { width: 138px; height: 68px;  background-position: -1px 0; }
-.word-research-2 { width: 138px; height: 121px; background-position: 0 -69px; }
-.word-research-3 { width: 138px; height: 84px;  background-position: 0 -191px; }
-
 .research-heading {
   margin: 0.5rem 0 0;
   align-self: start;
@@ -262,27 +270,6 @@ hr { border: 0; border-top: 1px dotted $text-faint; margin: 2rem 0; }
   .accent { color: $accent-hover; font-size: 1.68rem; }
   .thin { font-weight: 300; }
   .large { font-size: 2.1rem; }
-}
-
-.word-resources-online,
-.word-resources-resources {
-  display: inline-block;
-  background: url("{{ '/assets/images/site/public/word_resources.png' | relative_url }}") no-repeat;
-}
-.word-resources-online    { width: 164px; height: 67px; background-position: 0 0; }
-.word-resources-resources { width: 164px; height: 44px; background-position: 0 -67px; }
-
-.word-resources-stack {
-  display: flex;
-  flex-direction: column;
-  align-items: flex-start;
-  margin-bottom: 1.5rem;
-}
-
-.word-contact {
-  display: block;
-  width: 184px; height: 62px;
-  background: url("{{ '/assets/images/site/public/word_contact.png' | relative_url }}") no-repeat;
 }
 
 /* ---------- homepage ---------- */
@@ -319,38 +306,6 @@ hr { border: 0; border-top: 1px dotted $text-faint; margin: 2rem 0; }
   &:hover { background-position: -53px 0; }
 }
 
-/* Two horizontal decorative bars (sliced from nav_banners.png) */
-.home-divider-bars {
-  /* Trial: hide entirely on the home page. If the page looks too sparse
-     without them, remove this `display: none` to bring them back. */
-  display: none;
-
-  /* (Originals kept below in case we restore.) */
-  flex-flow: row nowrap;
-  width: 100%;
-  margin: 1rem auto 1.5rem;
-  max-width: none;
-  height: 39px;
-}
-/* Photo/gray seam in the trimmed image is at x=654 of 1015 (64.4%).
-   Empirically the rendered bar seam still landed slightly to the left
-   of the banner seam at 67.45%; bumped to 70% for the nudge. Tune
-   here if visually off. */
-.home-divider-bars .bar-dark  { flex: 0 0 70%; }
-.home-divider-bars .bar-light { flex: 1 1 auto; }
-.home-divider-bars .bar-dark,
-.home-divider-bars .bar-light {
-  height: 39px;
-  background-repeat: no-repeat;
-  background-size: 100% 100%;
-}
-.home-divider-bars .bar-dark  {
-  background-image: url("{{ '/assets/images/site/public/footer_bar_dark.png' | relative_url }}");
-}
-.home-divider-bars .bar-light {
-  background-color: #ccc;
-}
-
 .home-callouts {
   display: grid;
   grid-template-columns: auto 1fr auto;
@@ -372,8 +327,15 @@ hr { border: 0; border-top: 1px dotted $text-faint; margin: 2rem 0; }
   color: $text-muted;
 }
 
-@media (max-width: $bp-tablet) {
+/* Below ~1080px the arrow (left: -42px) and the 105% stage breakout
+   spill past the viewport and cause horizontal scroll. */
+@media (max-width: 1080px) {
   .home-research-arrow { display: none; }
+  .home-stage {
+    width: 100%;
+    margin-left: 0;
+    margin-right: 0;
+  }
 }
 
 /* Callouts collapse to single column ONLY in portrait. In landscape
@@ -407,12 +369,6 @@ hr { border: 0; border-top: 1px dotted $text-faint; margin: 2rem 0; }
        'what we do'. */
     text-align: left;
     padding: 0;
-  }
-
-  .home-divider-bars,
-  .home-divider-bars .bar-dark,
-  .home-divider-bars .bar-light {
-    height: 20px;
   }
 
   /* Logos at 50% of their default size on phone portrait — all pages. */
@@ -635,9 +591,7 @@ hr { border: 0; border-top: 1px dotted $text-faint; margin: 2rem 0; }
   padding: 0.85rem;
   margin: 0.4rem 0;
   border-radius: 4px;
-  & + .publication { border-top: none; }
 }
-.publication.featured + .publication.featured { border-top: none; margin-top: 0.4rem; }
 
 @media (max-width: $bp-tablet) {
   .pub-year-group { grid-template-columns: 80px 1fr; gap: 1rem; }
@@ -706,7 +660,7 @@ hr { border: 0; border-top: 1px dotted $text-faint; margin: 2rem 0; }
   }
 }
 
-@media (max-width: 1100px) {
+@media (max-width: $bp-tablet) {
   .news-entry { grid-template-columns: 1fr; }
   .news-entry .news-thumb {
     width: auto;
@@ -719,18 +673,6 @@ hr { border: 0; border-top: 1px dotted $text-faint; margin: 2rem 0; }
     margin: 0 auto !important;
     display: block;
   }
-}
-
-/* News post page */
-.news-post {
-  max-width: $content;
-  margin: 0 auto;
-
-  .news-date { color: $text-faint; font-size: 0.9rem; }
-  .news-title { font-size: 1.6rem; }
-  .news-image { display: block; margin: 1.25rem 0; max-width: 100%; border-radius: 4px; }
-  .news-body { font-size: 1rem; line-height: 1.7; color: $text-muted; }
-  .news-body img { display: block; margin: 1rem auto; }
 }
 
 /* ---------- show-more (details/summary) ---------- */
@@ -759,13 +701,6 @@ details.show-more {
 }
 
 /* ---------- resources ---------- */
-
-.word-resources-header {
-  display: flex;
-  flex-direction: column;
-  align-items: flex-start;
-  margin: 0.5rem 0 1.5rem;
-}
 
 .resource-row {
   display: grid;
@@ -813,7 +748,6 @@ details.show-more {
   align-items: center;
   margin: 1.5rem 0;
 
-  > i { align-self: start; margin-top: 0.5rem; }
   > p {
     margin: 0;
     color: $text-muted;
@@ -837,9 +771,6 @@ details.show-more {
 @media (max-width: $bp-tablet) {
   .research-row {
     grid-template-columns: 1fr;
-    /* Left-align the word-art sprites (3D puzzles, RNA structures…,
-       Cloud biochemistry) at narrow widths instead of centering. */
-    > i { margin: 0; }
     > a { grid-column: 1; }
   }
 }
@@ -854,7 +785,6 @@ details.show-more {
   margin-bottom: 2rem;
 
   .contact-heading { padding-top: 0.25rem; }
-  h2 { color: $accent; font-size: 1.1rem; margin-top: 0; }
   .contact-block { margin-bottom: 1rem; }
   .contact-text p { margin: 0 0 0.75rem; }
 }
@@ -901,7 +831,11 @@ details.show-more {
   flex: 0 0 68.86%;
   background-image: url("{{ '/assets/images/site/public/footer_bar_dark.png' | relative_url }}");
 }
-.footer-bar-teal { position: relative; }
+.footer-bar-teal {
+  position: relative;
+  flex: 1 1 auto;
+  background-image: url("{{ '/assets/images/site/public/footer_bar_teal.png' | relative_url }}");
+}
 
 /* Subtle "Admin" shortcut for lab members — links to CONTRIBUTING.md.
    Color matches the bar background so it's effectively hidden until
@@ -921,17 +855,6 @@ details.show-more {
   &:hover { color: #fff; }
 }
 
-/* On the home page, the admin link lives in the gray .bar-light. Match
-   that bar's #ccc background so it is completely invisible until hovered. */
-.home-admin {
-  color: #ccc;
-  &:hover { color: $text; }
-}
-.home-divider-bars .bar-light { position: relative; }
-.footer-bar-teal {
-  flex: 1 1 auto;
-  background-image: url("{{ '/assets/images/site/public/footer_bar_teal.png' | relative_url }}");
-}
 
 /* Footer bars are now shown on the home page too — the home divider
    bars between hero and callouts have been removed, so the footer
@@ -996,13 +919,5 @@ details.show-more {
     height: auto;
     background-size: auto 200%;
     background-position: 100% 0;
-  }
-  /* Drop the desktop 5% breakout — at narrow viewports it caused horizontal
-     overflow / scroll. */
-  .home-stage,
-  .home-divider-bars {
-    width: 100%;
-    margin-left: 0;
-    margin-right: 0;
   }
 }

@@ -1,7 +1,7 @@
 ---
 title: Controllable molecular motors engineered from myosin and RNA
 year: 2018
-authors: Omabegho, T., Gurel, P. S., Cheng, C. Y., Kim, L., Y., Ruijgrok, P. V., Das, R., Alushin, G.M., and Bryant, Z.
+authors: Omabegho, T., Gurel, P.S., Cheng, C.Y., Kim, L.Y., Ruijgrok, P.V., Das, R., Alushin, G.M., and Bryant, Z.
 journal: Nature Nanotechnology
 volume: "13"
 pages: "34-40"

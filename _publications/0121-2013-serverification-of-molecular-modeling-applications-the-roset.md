@@ -6,10 +6,10 @@ journal: PLOS One
 volume: "8"
 pages: "e63906"
 pdf: /assets/pdfs/2013_Lyskov_PLOSOne.pdf
-doi: "http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0063906"
+doi: "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0063906"
 order: 121
 link_labels:
   - "Server"
 link_urls:
-  - "http://rosie.rosettacommons.org/"
+  - "https://rosie.rosettacommons.org/"
 ---

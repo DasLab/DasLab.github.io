@@ -1,7 +1,7 @@
 ---
 title: Community science designed ribosomes with beneficial phenotypes
 year: 2023
-authors: "Krüger, A, Watkins A.M., Wellington-Oguri R., Romano, J., Kofman, C., DeFoe, A., Kim, Y., Anderson-Lee, J., Fisker, E., Townley J., Eterna Participants, d'Aquino, A.E., Das, R., Jewett, M.C."
+authors: "Krüger, A., Watkins, A.M., Wellington-Oguri, R., Romano, J., Kofman, C., DeFoe, A., Kim, Y., Anderson-Lee, J., Fisker, E., Townley, J., Eterna Participants, d'Aquino, A.E., Das, R., and Jewett, M.C."
 journal: Nature Communications
 volume: "14"
 pages: "961"

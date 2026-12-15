@@ -6,6 +6,6 @@ journal: in RNA 3D Structure Analysis and Prediction, eds. Leontis, N. and Westh
 volume: "27"
 pages: "43-65"
 pdf: /assets/pdfs/2012_Sripakdeevong_NAMB.pdf
-doi: "http://link.springer.com/book/10.1007/978-3-642-25740-7/page/1"
+doi: "https://doi.org/10.1007/978-3-642-25740-7_4"
 order: 129
 ---

@@ -6,7 +6,7 @@ journal: Proceedings of the National Academy of Sciences U.S.A.
 volume: "104"
 pages: "14664-14669"
 pdf: /assets/pdfs/2007_Das_PNAS.pdf
-doi: "http://www.pnas.org/content/104/37/14664.long"
+doi: "https://www.pnas.org/content/104/37/14664.long"
 order: 159
 link_labels:
   - "Models"

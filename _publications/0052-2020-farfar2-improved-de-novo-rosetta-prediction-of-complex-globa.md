@@ -1,7 +1,7 @@
 ---
 title: "FARFAR2: Improved de novo Rosetta prediction of complex global RNA folds"
 year: 2020
-authors: Watkins, A.M., Rangan, R., Das, R.
+authors: Watkins, A.M., Rangan, R., and Das, R.
 journal: Structure
 volume: "28"
 pages: "963-976"
@@ -10,7 +10,7 @@ doi: "https://www.cell.com/structure/fulltext/S0969-2126(20)30180-5"
 order: 52
 link_labels:
   - "Server"
-  - "Benchmarking scripts"
+  - "Scripts"
 link_urls:
   - "https://rosie.rosettacommons.org/farfar2"
   - "https://github.com/DasLab/rna_benchmark"

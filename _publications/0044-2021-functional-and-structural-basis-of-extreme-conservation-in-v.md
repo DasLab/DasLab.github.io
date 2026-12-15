@@ -1,7 +1,7 @@
 ---
 title: Functional and structural basis of extreme conservation in vertebrate 5’ untranslated regions
 year: 2021
-authors: Byeon, G.W., Cenik, E.S., Jiang, L., Tang, H., Das, R., Barna, M.
+authors: Byeon, G.W., Cenik, E.S., Jiang, L., Tang, H., Das, R., and Barna, M.
 journal: Nature Genetics
 volume: "53"
 pages: "729-741"

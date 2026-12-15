@@ -6,6 +6,6 @@ journal: Biochemistry
 volume: "53"
 pages: "3063-3065"
 pdf: /assets/pdfs/2014_Kladwang_Biochem.pdf
-doi: "http://pubs.acs.org/doi/abs/10.1021/bi5003426"
+doi: "https://pubs.acs.org/doi/abs/10.1021/bi5003426"
 order: 113
 ---

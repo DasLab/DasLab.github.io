@@ -1,7 +1,7 @@
 ---
 title: Using Rosetta for RNA homology modeling
 year: 2019
-authors: Watkins, A. M., Rangan, R., and Das, R.
+authors: Watkins, A.M., Rangan, R., and Das, R.
 journal: Methods in Enzymology
 volume: "623"
 pages: "177-207"

@@ -1,12 +1,12 @@
 ---
-title: "SAFA: Semi-Automated Footprinting Analysis software for high-throughput quantification of nucleic acid footprinting experiments."
+title: "SAFA: Semi-Automated Footprinting Analysis software for high-throughput quantification of nucleic acid footprinting experiments"
 year: 2005
 authors: Das, R., Laederach, A., Pearlman, S.M., Herschlag, D., and Altman, R.B.
 journal: RNA
 volume: "11"
 pages: "344-354"
 pdf: /assets/pdfs/2005_Das_RNA.pdf
-doi: "http://rnajournal.cshlp.org/content/11/3/344.long"
+doi: "https://rnajournal.cshlp.org/content/11/3/344.long"
 order: 166
 link_labels:
   - "Software"

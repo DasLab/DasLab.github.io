@@ -6,6 +6,6 @@ journal: Proceedings of the National Academy of Sciences U.S.A.
 volume: "108"
 pages: "12734-12739"
 pdf: /assets/pdfs/2011_Beauchamp_PNAS.pdf
-doi: "http://www.pnas.org/content/108/31/12734.abstract"
+doi: "https://www.pnas.org/content/108/31/12734.abstract"
 order: 137
 ---

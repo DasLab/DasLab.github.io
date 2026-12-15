@@ -8,6 +8,6 @@ pages: "699-707"
 thumb: /assets/images/publications/ribosolve_models.jpeg
 pdf: /assets/pdfs/2020_Kappel_NatureMethods_Ribosolve.pdf
 doi: "https://www.nature.com/articles/s41592-020-0878-9"
-featured: True
+featured: true
 order: 51
 ---

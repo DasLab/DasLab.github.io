@@ -1,7 +1,7 @@
 ---
 title: A robust peak detection method for RNA structure inference by high-throughput contact mapping
 year: 2009
-authors: Kim, J., Yu, S., Shim, B., Kim, H., Min, H., Chung, E-Y., Das, R., and Yoon S.
+authors: Kim, J., Yu, S., Shim, B., Kim, H., Min, H., Chung, E.-Y., Das, R., and Yoon, S.
 journal: Bioinformatics
 volume: "25"
 pages: "1137-1144"

@@ -1,7 +1,7 @@
 ---
 title: Comprehensive analysis of Saccharomyces cerevisiae intron structures in vivo
 year: 2025
-authors: Rangan, R., Huang, R., Hunter O., Pham P., Ares, Jr., M., Das, R.
+authors: Rangan, R., Huang, R., Hunter, O., Pham, P., Ares Jr., M., and Das, R.
 journal: Nature Structural & Molecular Biology
 volume: "32"
 pages: "1488-1502"

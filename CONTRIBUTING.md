@@ -15,6 +15,8 @@ You'll need a (free) GitHub account, and Rhiju (or any DasLab org admin) needs t
 | `_publications/` | One `.md` file per paper | Adding a new paper, marking one as featured |
 | `assets/images/people/` | Lab member portraits | Uploading a new photo |
 | `assets/images/news/` | Photos for news posts | Uploading a thumbnail for a news item |
+| `assets/images/publications/` | Thumbnails for featured papers | Uploading a figure for a featured paper |
+| `assets/pdfs/` | Paper PDFs | Uploading the PDF for a new paper |
 
 ---
 
@@ -100,12 +102,14 @@ The alumni list is automatically sorted by `end_year` (newest first), then alpha
    image: /assets/images/news/chaitanya-joshi.jpg
    ---
 
-   Welcome to **Chaitanya Joshi**, our newest postdoctoral fellow!
+   <p>Welcome to <b>Chaitanya Joshi</b>, our newest postdoctoral fellow!
    Chaitanya joins us after developing the first RNA deep learning
-   design methods at the University of Cambridge.
+   design methods at the University of Cambridge.</p>
 
-   <a class="read-more" href="https://example.com/announcement">Read more →</a>
+   <a class="read-more" href="https://example.com/announcement" target="_blank" rel="noopener noreferrer external">Read more →</a>
    ```
+
+   Write the body as `<p>...</p>` paragraphs. If there is an external page to point to, end with a `read-more` button copied exactly as above (same `class`, `target` and `rel`).
 
 5. Commit.
 
@@ -124,18 +128,20 @@ The news index shows every post from the current year (or the 10 most recent pos
    ---
    title: A descriptive title without surrounding quotes
    year: 2026
-   authors: Doe, J., Smith, K., Das, R.
+   authors: Doe, J.A., Smith, K., and Das, R.
    journal: Nature Communications
-   pdf: https://example.com/paper.pdf      # link to the PDF
+   pdf: /assets/pdfs/Doe_Das_NatCommun_2026.pdf   # upload the PDF to assets/pdfs/ first
    doi: "https://doi.org/10.1038/s41467-..."  # link to the journal
    order: 0                                 # must match the NNNN in the filename
    ---
    ```
 
+   **Authors:** `Surname, F.M.` with no space between initials, separated by commas, with `and` before the last author: `Doe, J.A., Smith, K., and Das, R.`
+
 5. **Optional fields:**
-   - `featured: true` — paper appears with a thumbnail and pale-teal background highlight
+   - `featured: true` (lowercase `true`) — paper appears with a thumbnail and pale-teal background highlight
    - `thumb: /assets/images/publications/myfigure.png` — figure for featured papers
-   - `link_labels:` and `link_urls:` — extra labeled links (Preprint, Server, Code, etc.):
+   - `link_labels:` and `link_urls:` — extra labeled links. Use only these labels: `Preprint`, `Code`, `Software`, `Server`, `Data`, `Models`, `Checkpoints`, `Scripts`.
 
      ```yaml
      link_labels:

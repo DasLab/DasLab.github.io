@@ -6,6 +6,6 @@ journal: RNA
 volume: "18"
 pages: "1123-1141"
 pdf: /assets/pdfs/2012_Frederiksen_RNA.pdf
-doi: "http://rnajournal.cshlp.org/content/18/6/1123"
+doi: "https://rnajournal.cshlp.org/content/18/6/1123"
 order: 131
 ---

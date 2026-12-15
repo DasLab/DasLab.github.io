@@ -1,7 +1,7 @@
 ---
 title: A study of strange particles produced in neutrino neutral current interactions in the NOMAD experiment
 year: 2004
-authors: Naumov, D. Chukanov, A., Naumova, E., Popv, B., Astier, et al. [NOMAD collaboration]
+authors: Naumov, D., Chukanov, A., Naumova, E., Popov, B., Astier, P., et al. [NOMAD collaboration]
 journal: Nuclear Physics B
 volume: "700"
 pages: "51-68"

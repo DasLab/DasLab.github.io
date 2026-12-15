@@ -1,7 +1,7 @@
 ---
 title: "RNA structure: a renaissance begins?"
 year: 2021
-authors: Das R.
+authors: Das, R.
 journal: Nature Methods
 volume: "18"
 pages: "439"

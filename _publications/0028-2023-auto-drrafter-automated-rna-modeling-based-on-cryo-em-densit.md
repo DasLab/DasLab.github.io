@@ -1,8 +1,8 @@
 ---
 title: "Auto-DRRAFTER: automated RNA modeling based on cryo-EM density"
 year: 2023
-authors: Ma, H., Pham, P., Luo, B., Rangan, R., Kappel, K., Su, Z., Das, R.
-journal: Methods Mol Biol.
+authors: Ma, H., Pham, P., Luo, B., Rangan, R., Kappel, K., Su, Z., and Das, R.
+journal: Methods in Molecular Biology
 volume: "2568"
 pages: "193-211"
 pdf: /assets/pdfs/Auto-DRRAFTER.pdf

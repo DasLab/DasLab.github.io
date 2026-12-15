@@ -1,7 +1,7 @@
 ---
 title: Complex water networks visualized through 2.2-2.3 Angstrom cryogenic electron microscopy of RNA
 year: 2025
-authors: Kretsch, R.C., Li, S., Pintilie, G., Palo, M.Z., Case, D.A., Das, R., Zhang, K., Chiu, W.
+authors: Kretsch, R.C., Li, S., Pintilie, G., Palo, M.Z., Case, D.A., Das, R., Zhang, K., and Chiu, W.
 journal: Nature
 volume: "642"
 pages: "250-259"

@@ -4,6 +4,6 @@ date: 2020-07-21
 image: /assets/images/news/Das_summer_students.jpg
 ---
 
-<p class="TEXT">
-              Welcome to our new summer students <b>Jose Chacon</b> and <b>Alexandra “Lexy” Strom</b>!
-            </p>
+<p>
+Welcome to our new summer students <b>Jose Chacon</b> and <b>Alexandra “Lexy” Strom</b>!
+</p>

@@ -1,7 +1,7 @@
 ---
 title: Hidden structural modules in a cooperative RNA folding transition
 year: 2018
-authors: Gracia, B., Al-Hashimi, H.M., Bisaria N., Das, R., Herschlag, D., and Russell, R.
+authors: Gracia, B., Al-Hashimi, H.M., Bisaria, N., Das, R., Herschlag, D., and Russell, R.
 journal: Cell Reports
 volume: "22"
 pages: "3240-3250"

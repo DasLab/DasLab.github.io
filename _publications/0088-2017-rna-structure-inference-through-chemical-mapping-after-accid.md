@@ -7,7 +7,7 @@ volume: "114"
 pages: "9876-9881"
 thumb: /assets/images/publications/Fig4_FourRNAs_UpdatedForSecondProofs_WEBSITETHUMB.png
 pdf: /assets/pdfs/2017_Cheng_PNAS.pdf
-doi: "http://www.pnas.org/content/114/37/9876"
-featured: True
+doi: "https://www.pnas.org/content/114/37/9876"
+featured: true
 order: 88
 ---

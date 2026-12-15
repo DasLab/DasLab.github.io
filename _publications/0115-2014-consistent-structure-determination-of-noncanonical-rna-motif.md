@@ -7,11 +7,11 @@ volume: "11"
 pages: "413-416"
 thumb: /assets/images/publications/2014_Sripakdeevong_NatMeth.png
 pdf: /assets/pdfs/2014_Sripakdeevong_NatMeth.pdf
-doi: "http://www.nature.com/nmeth/journal/v11/n4/full/nmeth.2876.html"
-featured: True
+doi: "https://www.nature.com/nmeth/journal/v11/n4/full/nmeth.2876.html"
+featured: true
 order: 115
 link_labels:
   - "Server"
 link_urls:
-  - "http://rosie.rosettacommons.org/rna_denovo/"
+  - "https://rosie.rosettacommons.org/rna_denovo/"
 ---

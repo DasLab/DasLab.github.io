@@ -6,6 +6,6 @@ journal: PLOS One
 volume: "8"
 pages: "e67051"
 pdf: /assets/pdfs/2013_Drew_PLOSOne.pdf
-doi: "http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0067051"
+doi: "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0067051"
 order: 119
 ---

@@ -6,6 +6,6 @@ journal: Journal of the American Chemical Society
 volume: "127"
 pages: "8272-8273"
 pdf: /assets/pdfs/2005_Das_JACS.pdf
-doi: "http://pubs.acs.org/doi/abs/10.1021/ja051422h"
+doi: "https://pubs.acs.org/doi/abs/10.1021/ja051422h"
 order: 164
 ---

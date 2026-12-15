@@ -1,7 +1,7 @@
 ---
 title: Structures of nucleotide-bound human telomerase at several steps of its telomeric DNA repeat addition cycle
 year: 2026
-authors: Balch, S. Franco-Echevarría, E. Ghanim, G.E. Kretsch, R.C. Das, R. Nguyen, T.H.D.
+authors: Balch, S., Franco-Echevarría, E., Ghanim, G.E., Kretsch, R.C., Das, R., and Nguyen, T.H.D.
 journal: Nature Communications
 volume: "17"
 pages: "1847"

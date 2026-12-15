@@ -1,5 +1,5 @@
 ---
-title: Modeling complex RNA tertiary folds with Rosetta.
+title: Modeling complex RNA tertiary folds with Rosetta
 year: 2015
 authors: Cheng, C.Y., Chou, F.-C., and Das, R.
 journal: Methods in Enzymology

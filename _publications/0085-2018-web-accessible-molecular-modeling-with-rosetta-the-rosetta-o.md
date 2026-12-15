@@ -6,10 +6,10 @@ journal: Protein Science
 volume: "27"
 pages: "259-268"
 pdf: /assets/pdfs/2018_Moretti_ProSci.pdf
-doi: "http://onlinelibrary.wiley.com/doi/10.1002/pro.3313/full"
+doi: "https://onlinelibrary.wiley.com/doi/10.1002/pro.3313/full"
 order: 85
 link_labels:
-  - "ROSIE Servers"
+  - "Server"
 link_urls:
-  - "http://rosie.rosettacommons.org/"
+  - "https://rosie.rosettacommons.org/"
 ---

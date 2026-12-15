@@ -1,9 +1,10 @@
 ---
 title: Redesigning the Eterna100 RNA design benchmark for the Vienna 2 folding engine
 year: 2026
-authors: Koodli, R.V., Rudolfs, B., Romano, J., Wayment-Steele, H.K., Dunlap IV, W.A., Eterna Participants, Das, R.
+authors: Koodli, R.V., Rudolfs, B., Romano, J., Wayment-Steele, H.K., Dunlap IV, W.A., Eterna Participants, and Das, R.
 journal: bioRxiv
-pdf: https://www.biorxiv.org/content/10.1101/2021.08.26.457839v3.full.pdf
+pdf: /assets/pdfs/Koodli_et_al_Eterna100V2_bioRxiv_2025.pdf
+doi: "https://doi.org/10.1101/2021.08.26.457839"
 order: 1
 link_labels:
   - "Preprint"

@@ -9,7 +9,7 @@ pdf: /assets/pdfs/2012_Cordero_Bioinfo.pdf
 doi: "http://bioinformatics.oxfordjournals.org/content/28/22/3006"
 order: 125
 link_labels:
-  - "Database"
+  - "Data"
 link_urls:
-  - "http://rmdb.stanford.edu/"
+  - "https://rmdb.stanford.edu/"
 ---

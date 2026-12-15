@@ -6,6 +6,6 @@ journal: RNA
 volume: "17"
 pages: "1204-1212"
 pdf: /assets/pdfs/2011_Rocca-Serra_RNA.pdf
-doi: "http://rnajournal.cshlp.org/content/17/7/1204.long"
+doi: "https://rnajournal.cshlp.org/content/17/7/1204.long"
 order: 140
 ---

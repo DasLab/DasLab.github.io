@@ -11,16 +11,11 @@ collections:
   publications:
     output: false
   news:
-    output: true
-    permalink: /news/:year-:month-:day-:slug/
-  resources:
     output: false
 
 defaults:
   - scope: { path: "" }
     values: { layout: "default" }
-  - scope: { path: "", type: "news" }
-    values: { layout: "post" }
 
 exclude:
   - Gemfile

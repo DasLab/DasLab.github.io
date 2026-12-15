@@ -1,7 +1,7 @@
 ---
 title: "RiboDraw: semiautomated two-dimensional drawing of RNA tertiary structure diagrams"
 year: 2021
-authors: Das, R., Watkins, A.W.
+authors: Das, R., and Watkins, A.W.
 journal: NAR Genomics and Bioinformatics
 volume: "3"
 pdf: /assets/pdfs/lqab091.pdf

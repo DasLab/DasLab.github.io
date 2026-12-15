@@ -8,12 +8,12 @@ pages: "eaar5316"
 thumb: /assets/images/publications/stepwise_icon.png
 pdf: /assets/pdfs/2018_Watkins_ScienceAdvances_WITH_SUPPS.pdf
 doi: "https://doi.org/10.1126/sciadv.aar5316"
-featured: True
+featured: true
 order: 79
 link_labels:
-  - "Stanford Digital Repository PURL"
-  - "ROSIE server"
+  - "Data"
+  - "Server"
 link_urls:
   - "https://purl.stanford.edu/fq893cm4516"
-  - "http://rosie.rosettacommons.org/stepwise/"
+  - "https://rosie.rosettacommons.org/stepwise/"
 ---

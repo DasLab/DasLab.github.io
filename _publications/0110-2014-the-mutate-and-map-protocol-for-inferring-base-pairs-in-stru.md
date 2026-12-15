@@ -6,6 +6,6 @@ journal: Methods in Molecular Biology
 volume: "1086"
 pages: "53-77"
 pdf: /assets/pdfs/2014_Cordero_MIMB.pdf
-doi: "http://link.springer.com/protocol/10.1007%2F978-1-62703-667-2_4"
+doi: "https://link.springer.com/protocol/10.1007%2F978-1-62703-667-2_4"
 order: 110
 ---

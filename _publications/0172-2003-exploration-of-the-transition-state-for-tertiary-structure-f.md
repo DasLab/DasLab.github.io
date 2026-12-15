@@ -1,5 +1,5 @@
 ---
-title: Exploration of the transition state for tertiary structure formation between an RNA helix and a large structured RNA.
+title: Exploration of the transition state for tertiary structure formation between an RNA helix and a large structured RNA
 year: 2003
 authors: Bartley, L., Zhuang, X., Das, R., Chu, S., and Herschlag, D.
 journal: Journal of Molecular Biology

@@ -8,6 +8,6 @@ pages: "1839-1852"
 thumb: /assets/images/publications/opentb_thumbnail.png
 pdf: /assets/pdfs/ChoeAndreasson_NatureChemistry_2025.pdf
 doi: "https://doi.org/10.1038/s41557-025-01907-8"
-featured: True
+featured: true
 order: 8
 ---

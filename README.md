@@ -46,4 +46,4 @@ cd ..
 python3 tools/scrape_content.py
 ```
 
-Note: this overwrites everything in `_people/`, `_alumni/`, `_publications/`, `_news/`. Don't run it after lab members have hand-edited content unless you're prepared to re-merge.
+Note: this overwrites everything in `_people/`, `_publications/`, `_news/`. Don't run it after lab members have hand-edited content unless you're prepared to re-merge.

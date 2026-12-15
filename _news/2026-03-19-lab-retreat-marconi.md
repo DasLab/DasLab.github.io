@@ -4,7 +4,7 @@ date: 2026-03-19
 image: /assets/images/news/marconi_retreat_alumni.png
 ---
 
-<p class="TEXT">
+<p>
 Our lab had a retreat at the Marconi Lodge to discuss the future of RNA modeling and design, organized by Ann Kladwang.
 We're really grateful to recent alumni in California — <b>David Cox</b>, <b>Kalli Kappel</b>, and <b>Rachael Kretsch</b> — for joining us.
 Join them as they kick off their independent research careers at

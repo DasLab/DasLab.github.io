@@ -1,7 +1,7 @@
 ---
 title: Folding heterogeneity in the essential human telomerase RNA three-way junction
 year: 2020
-authors: Palka, C., Forino, N.M., Henstchel, J., Das, R., Stone, M.D.
+authors: Palka, C., Forino, N.M., Henstchel, J., Das, R., and Stone, M.D.
 journal: RNA
 volume: "26"
 pages: "1787-1800"

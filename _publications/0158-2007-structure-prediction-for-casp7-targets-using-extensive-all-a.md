@@ -6,6 +6,6 @@ journal: Proteins
 volume: "69"
 pages: "118-128"
 pdf: /assets/pdfs/2007_Das_Protein.pdf
-doi: "http://onlinelibrary.wiley.com/doi/10.1002/prot.21636/abstract"
+doi: "https://onlinelibrary.wiley.com/doi/10.1002/prot.21636/abstract"
 order: 158
 ---

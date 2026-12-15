@@ -1,7 +1,7 @@
 ---
 title: Geometric deep learning of RNA structure
 year: 2021
-authors: Townshend, R. J. L.*, Eismann, S.*, Watkins, A.M.*, Rangan, R., Karelina, M. Das, R., Dror, R.O. (*co-lead authors)
+authors: Townshend, R.J.L.*, Eismann, S.*, Watkins, A.M.*, Rangan, R., Karelina, M., Das, R., and Dror, R.O. (*Co-lead authors)
 journal: Science
 volume: "373"
 pages: "1047-1051"
