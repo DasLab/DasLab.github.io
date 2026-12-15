@@ -601,7 +601,8 @@ hr { border: 0; border-top: 1px dotted $text-faint; margin: 2rem 0; }
   .pub-year-group { grid-template-columns: 1fr; }
   .pub-year { position: static; margin-bottom: 0.5rem; }
   .publication:has(.pub-thumb) { grid-template-columns: 1fr; }
-  .publication .pub-thumb { width: 100%; max-width: 240px; }
+  /* Center the thumb in the single-column row, as on /news/. */
+  .publication .pub-thumb { width: 100%; max-width: 240px; justify-self: center; margin: 0 auto; }
 }
 
 /* ---------- news ---------- */
