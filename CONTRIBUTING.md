@@ -141,7 +141,8 @@ The news index shows every post from the current year (or the 10 most recent pos
 5. **Optional fields:**
    - `featured: true` (lowercase `true`) — paper appears with a thumbnail and pale-teal background highlight
    - `thumb: /assets/images/publications/myfigure.png` — figure for featured papers
-   - `link_labels:` and `link_urls:` — extra labeled links. Use only these labels: `Preprint`, `Code`, `Software`, `Server`, `Data`, `Models`, `Checkpoints`, `Scripts`.
+   - `supp: /assets/pdfs/..._SupplementalData.xlsx` — supplemental file that can't be appended to the PDF; shown as "Supplemental Data" right after "Paper"
+   - `link_labels:` and `link_urls:` — extra labeled links. Use only these labels: `Preprint`, `Code`, `Software`, `Server`, `Data`, `Models`, `Checkpoints`, `Scripts`, `Repository`.
 
      ```yaml
      link_labels:

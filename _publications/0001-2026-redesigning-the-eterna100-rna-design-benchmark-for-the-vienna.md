@@ -6,8 +6,9 @@ journal: bioRxiv
 pdf: /assets/pdfs/Koodli_et_al_Eterna100V2_bioRxiv_2026.pdf
 doi: "https://doi.org/10.1101/2021.08.26.457839"
 order: 1
+supp: /assets/pdfs/Koodli_et_al_Eterna100V2_bioRxiv_2026_SupplementalData.xlsx
 link_labels:
-  - "Supplemental Data"
+  - "Repository"
 link_urls:
-  - "/assets/pdfs/Koodli_et_al_Eterna100V2_bioRxiv_2026_SupplementalData.xlsx"
+  - "https://github.com/eternagame/eterna100-benchmarking"
 ---
