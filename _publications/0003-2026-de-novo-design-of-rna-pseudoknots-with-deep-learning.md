@@ -10,8 +10,4 @@ pdf: /assets/pdfs/Townley_Kladwang_Science_2026.pdf
 doi: "https://dx.doi.org/10.1126/science.aeg6829"
 featured: true
 order: 3
-link_labels:
-  - "Preprint"
-link_urls:
-  - "https://doi.org/10.64898/2026.05.21.726960"
 ---

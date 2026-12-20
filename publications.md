@@ -33,8 +33,8 @@ permalink: /publications/
           {% if pub.journal %}<p class="pub-meta"><em>{{ pub.journal }}</em>{% if pub.volume %} {{ pub.volume }}{% endif %}{% if pub.pages %}, {{ pub.pages }}{% endif %}.</p>{% endif %}
           <p class="pub-links">
             {% if pub.pdf %}<a href="{{ pub.pdf }}" target="_blank" rel="noopener">Paper</a>{% endif %}{% if pub.supp %}<a href="{{ pub.supp }}" target="_blank" rel="noopener">Supplemental Data</a>{% endif %}
-            {% if pub.doi %}<a href="{{ pub.doi }}" target="_blank" rel="noopener">Link</a>{% endif %}
             {% if pub.link_labels %}{% for label in pub.link_labels %}<a href="{{ pub.link_urls[forloop.index0] }}" target="_blank" rel="noopener">{{ label }}</a>{% endfor %}{% endif %}
+            {% if pub.doi %}<a href="{{ pub.doi }}" target="_blank" rel="noopener">Link</a>{% endif %}
           </p>
         </div>
       </article>
@@ -63,8 +63,8 @@ permalink: /publications/
             {% if pub.journal %}<p class="pub-meta"><em>{{ pub.journal }}</em>{% if pub.volume %} {{ pub.volume }}{% endif %}{% if pub.pages %}, {{ pub.pages }}{% endif %}.</p>{% endif %}
             <p class="pub-links">
               {% if pub.pdf %}<a href="{{ pub.pdf }}" target="_blank" rel="noopener">Paper</a>{% endif %}{% if pub.supp %}<a href="{{ pub.supp }}" target="_blank" rel="noopener">Supplemental Data</a>{% endif %}
-              {% if pub.doi %}<a href="{{ pub.doi }}" target="_blank" rel="noopener">Link</a>{% endif %}
               {% if pub.link_labels %}{% for label in pub.link_labels %}<a href="{{ pub.link_urls[forloop.index0] }}" target="_blank" rel="noopener">{{ label }}</a>{% endfor %}{% endif %}
+              {% if pub.doi %}<a href="{{ pub.doi }}" target="_blank" rel="noopener">Link</a>{% endif %}
             </p>
           </div>
         </article>
