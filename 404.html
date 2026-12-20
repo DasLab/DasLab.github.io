@@ -20,9 +20,14 @@ permalink: /404.html
 <script>
 // Redirect old Django site PDF paths to new Jekyll paths
 // Old: /site_data/pub_pdf/foo.pdf  →  New: /assets/pdfs/foo.pdf
+// Superseded PDFs forward to their latest version.
+var renamed = {
+  'Koodli_et_al_Eterna100V2_bioRxiv_2025.pdf': 'Koodli_et_al_Eterna100V2_bioRxiv_2026.pdf'
+};
 var path = window.location.pathname;
-var match = path.match(/^\/site_data\/pub_pdf\/(.+\.pdf)$/i);
+var match = path.match(/^\/(?:site_data\/pub_pdf|assets\/pdfs)\/(.+\.pdf)$/i);
 if (match) {
-  window.location.replace('/assets/pdfs/' + match[1]);
+  var file = renamed[match[1]] || match[1];
+  if (path !== '/assets/pdfs/' + file) window.location.replace('/assets/pdfs/' + file);
 }
 </script>
