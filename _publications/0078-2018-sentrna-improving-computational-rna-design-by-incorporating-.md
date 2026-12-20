@@ -6,9 +6,7 @@ journal: arXiv
 doi: "https://doi.org/10.48550/arXiv.1803.03146"
 order: 78
 link_labels:
-  - "Preprint"
   - "Software"
 link_urls:
-  - "https://arxiv.org/abs/1803.03146"
   - "https://github.com/jadeshi/SentRNA"
 ---
