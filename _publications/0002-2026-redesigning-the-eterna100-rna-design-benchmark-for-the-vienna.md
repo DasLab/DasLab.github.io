@@ -5,7 +5,7 @@ authors: Koodli, R.V., Rudolfs, B., Romano, J., Wayment-Steele, H.K., Dunlap IV,
 journal: bioRxiv
 pdf: /assets/pdfs/Koodli_et_al_Eterna100V2_bioRxiv_2026.pdf
 doi: "https://doi.org/10.1101/2021.08.26.457839"
-order: 1
+order: 2
 supp: /assets/pdfs/Koodli_et_al_Eterna100V2_bioRxiv_2026_SupplementalData.xlsx
 link_labels:
   - "Repository"

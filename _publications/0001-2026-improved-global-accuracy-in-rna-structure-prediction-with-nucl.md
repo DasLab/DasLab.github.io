@@ -6,7 +6,7 @@ journal: bioRxiv
 pdf: /assets/pdfs/Nucleo.pdf
 thumb: /assets/images/news/Dhaf_gly_nucleo.png
 featured: true
-order: 0
+order: 1
 link_labels:
   - "Preprint"
   - "Code"

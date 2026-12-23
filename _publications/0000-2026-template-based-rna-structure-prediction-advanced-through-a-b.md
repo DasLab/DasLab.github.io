@@ -7,5 +7,5 @@ thumb: /assets/images/publications/Kaggle_PZ54_long.png
 pdf: /assets/pdfs/Lee_He_NatMethods_2026.pdf
 doi: "https://doi.org/10.1038/s41592-026-03293-6"
 featured: true
-order: 6
+order: 0
 ---
